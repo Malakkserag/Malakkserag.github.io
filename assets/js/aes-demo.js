@@ -37,7 +37,7 @@
     var phase = document.getElementById('hero-aes-phase');
     var out = document.getElementById('hero-aes-out');
 
-    var plain = textBytes('MALAK SERAG 2028');
+    var plain = textBytes('Malak Serag'.padEnd(16, ' '));
     var run = AES.trace(plain, textBytes('COMPUTERENGINEER'));
     var steps = run.steps;
     var cipherHex = hexString(run.ciphertext);

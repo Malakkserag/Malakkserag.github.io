@@ -225,26 +225,27 @@ a:hover > .ar, a:hover > h4 > .ar { transform: translate(2px, -2px); }
 }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(32px, 6vw, 84px); align-items: center; }
 
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
-  margin-bottom: 26px;
+.hero .eyebrow {
+  display: inline-flex; align-items: center; gap: 10px; max-width: 100%;
+  padding: 7px 13px; margin-bottom: 24px; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--surface); color: var(--ink-2);
+  font: 500 clamp(.7rem, 1.3vw, .78rem)/1.4 var(--sans);
 }
-.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); position: relative; }
+.pulse { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); position: relative; }
 .pulse::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1px solid var(--ok); animation: ping 2.4s var(--ease) infinite; }
 @keyframes ping { from { transform: scale(0.5); opacity: 0.9; } to { transform: scale(1.7); opacity: 0; } }
 
 h1 {
   font-family: var(--serif); font-weight: 400;
-  font-size: clamp(3rem, 8.2vw, 6.6rem); line-height: 0.94; letter-spacing: -0.025em;
+  font-size: clamp(2.6rem, 5.4vw, 4.9rem); line-height: 0.94; letter-spacing: -0.025em;
   text-wrap: balance;
 }
 h1 em, h2 em { color: var(--accent); }
-.h1-kicker {
-  display: block; margin-bottom: 0.5em;
-  font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.2; letter-spacing: 0; color: var(--ink-2);
+.hero-subtitle {
+  margin-top: 18px; max-width: 48ch; font-size: clamp(1rem, 1.6vw, 1.18rem);
+  font-weight: 500; line-height: 1.5; text-wrap: balance;
 }
-.hero-bio { margin-top: 28px; max-width: 56ch; font-size: clamp(1.02rem, 1.3vw, 1.14rem); color: var(--ink-2); }
+.hero-bio { margin-top: 14px; max-width: 56ch; font-size: clamp(1.02rem, 1.3vw, 1.14rem); color: var(--ink-2); }
 .hero-cta { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .hero-social { display: inline-flex; gap: 8px; margin-left: 6px; }
 .hero-social .icon-btn { width: 46px; height: 46px; }
@@ -283,7 +284,7 @@ h1 em, h2 em { color: var(--accent); }
 
 .specs {
   margin-top: clamp(48px, 7vw, 92px);
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line);
 }
 .specs div { padding: 22px 22px 24px 0; }

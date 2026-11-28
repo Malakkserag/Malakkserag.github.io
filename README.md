@@ -35,5 +35,5 @@ files as they are, and opening `index.html` in a browser works too.
 - **Change the pipeline demo:** the stages and log lines in `assets/js/pipeline-demo.js` follow
   `.gitlab-ci.yml` in the GitLab repository. Keep the two in step if the pipeline changes.
 - **Change the name in the hero animation:** the text and key are in `assets/js/aes-demo.js`
-  and must be exactly 16 characters each. Update the static letters in the
+  with the ASCII name space-padded to 16 bytes and a 16-byte key. Update the static letters in the
   `hero-aes-grid` block of `index.html` to match.
